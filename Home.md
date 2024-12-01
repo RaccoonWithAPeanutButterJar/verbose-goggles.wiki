@@ -1,4 +1,5 @@
 Tere tulemast verbose-goggles wikisse!
+
 Projekti eesmärk on luua platvorm, mis tutvustab klassikalisi retromänge. Külastajatel on võimalus proovida kahte ikoonilist mängu – Space Invaders ja Tetris – ning saada nende kohta lühike ja põnev ajalooline ülevaade. 
 
 Pealehel saab retromängudest üldiselt lühikese ülevaate ning on võimalus minna teistele lehekülgedele, kus annab antud mängust rohkem ülevaadet
